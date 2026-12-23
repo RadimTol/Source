@@ -621,7 +621,7 @@ translate_batch_local <- function(texts) {
     output <- suppressWarnings(system2(translation_python, args = shQuote(args), stdout = TRUE, stderr = TRUE))
     status <- attr(output, "status")
     if (!is.null(status) && status != 0L) {
-      stop(paste("Lokalni preklad selhal:", paste(tail(output, 12), collapse = " | ")))
+      stop(paste("Lokalni preklad selhal:", paste(output, collapse = "\n")))
     }
     if (!file.exists(output_file)) stop("Prekladac nevytvoril vysledny soubor")
     answer <- unlist(jsonlite::fromJSON(output_file), use.names = FALSE)
@@ -649,7 +649,13 @@ fill_czech_abstracts <- function(df) {
   if (!length(missing)) return(df)
   originals <- unique(df$abstract[missing])
   log_msg("INFO", sprintf("Lokalni preklad: %d novych unikatnich abstraktu", length(originals)))
-  translations <- translate_batch_local(originals)
+  translations <- tryCatch(
+    translate_batch_local(originals),
+    error = function(e) {
+      log_msg("WARN", paste("Preklad selhal; ukladam puvodni abstrakty:", e$message))
+      rep("", length(originals))
+    }
+  )
   for (j in seq_along(originals)) {
     if (nzchar(trimws(translations[[j]]))) assign(originals[[j]], translations[[j]], envir = translation_cache)
   }

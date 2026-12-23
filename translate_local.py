@@ -27,7 +27,14 @@ def main():
 
     local_only = os.environ.get('LOCAL_TRANSLATION_OFFLINE', '0') == '1'
     tokenizer = MarianTokenizer.from_pretrained(MODEL, local_files_only=local_only)
-    model = MarianMTModel.from_pretrained(MODEL, local_files_only=local_only)
+    try:
+        model = MarianMTModel.from_pretrained(MODEL, local_files_only=local_only)
+    except OSError:
+        if local_only:
+            raise
+        print("Model load failed; retrying with a fresh download", file=sys.stderr)
+        tokenizer = MarianTokenizer.from_pretrained(MODEL, force_download=True)
+        model = MarianMTModel.from_pretrained(MODEL, force_download=True)
     model.eval()
     # Work on CPU to remain usable on ordinary Windows PCs without GPU.
     model.to('cpu')
