@@ -1,4 +1,16 @@
 ﻿"date","keyword","source","link","abstract"
+"2026-12-31","Extrémy","NYTimes World","https://www.nytimes.com/2026/12/31/world/europe/wildfire-climate-change-scotland-cairngorms.html","As climate change brings unfamiliar heat and drought to Britain, the carbon-rich peat that blankets parts of the Scottish Highlands is increasingly at risk.
+
+ČESKÝ PŘEKLAD:
+Vzhledem k tomu, že změna klimatu přináší Británii neznámé teplo a sucho, je stále více ohrožena rašelina bohatá na uhlík, která přikrývá části Skotské vysočiny."
+"2026-12-31","Klimatická změna","NYTimes World","https://www.nytimes.com/2026/12/31/world/europe/wildfire-climate-change-scotland-cairngorms.html","As climate change brings unfamiliar heat and drought to Britain, the carbon-rich peat that blankets parts of the Scottish Highlands is increasingly at risk.
+
+ČESKÝ PŘEKLAD:
+Vzhledem k tomu, že změna klimatu přináší Británii neznámé teplo a sucho, je stále více ohrožena rašelina bohatá na uhlík, která přikrývá části Skotské vysočiny."
+"2026-12-31","Extrémy","Seznam Zpravy","https://www.seznamzpravy.cz/clanek/domaci-zivot-v-cesku-rok-ktery-posunul-hranice-pocasi-v-cesku-naplno-potvrdilo-obavany-trend-323245","Jak vystihnout rok 2026 z hlediska počasí? Vedro, sucho a rekordy, shodují se experti. Podle nich se potvrzuje trend oteplování klimatu v Česku.
+
+ČESKÝ PŘEKLAD:
+Jak vystihnout rok 2026 zlediska počasí? Vedro, sucho a rekordy, shodují se experti. Podle nich se potvrzuje trend oteplování klimatu v Česku."
 "2026-12-30","Extrémy","BBC World","https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss","Much of southern California is on flood watch as storms are expected to dump excessive rain and bring powerful winds.
 
 ČESKÝ PŘEKLAD:
@@ -11,6 +23,30 @@ Rok 2026 se do historie zapíše jako dvanáct měsíců extrémního počasí v
 
 ČESKÝ PŘEKLAD:
 Po pěti letech sucha se nyní vrací voda a rodiny a jejich vodní buvoli se také začali vracet. Stěhovaví ptáci a místní ryby budou trvat déle."
+"2026-12-30","Emise","arXiv","https://arxiv.org/abs/2612.48431v1","The Large-Sized Telescopes (LSTs) of the Cherenkov Telescope Array Observatory (CTAO) are designed to detect gamma rays between tens of GeV and a few TeV. Characterised by an excellent sensitivity at a few hundred GeV, an energy threshold as low as 20 GeV, and the capability to repoint rapidly to any location in the sky within $\sim20$ seconds, the LSTs are ideal for transient-source studies up to redshift $z\sim1$. Such transients, including core-collapse supernovae and gamma-ray bursts, produce rich multi-wavelength emission, while a subse...
+
+ČESKÝ PŘEKLAD:
+Large-Sized Telescopes (LSTs) z Cherenkov Telescope Array Observatory (CTAO) jsou navrženy tak, aby detekovat gama paprsky mezi desítkami GeV a několika TeV. Charakterizovány vynikající citlivost na několik set GeV, energetická prahová hodnota tak nízká, jak 20 GeV, a schopnost rychle zaměřit na jakékoli místo na obloze v rámci $\sim20$ sekundy, LSTs jsou ideální pro přechodně-source studie až do červenou směnu $z\sim1$. Tyto přechody, včetně jádro-kollapse supernovae a gama-ray výbuchy, produkovat bohaté multi-vlnové emise, zatímco subse..."
+"2026-12-30","Emise","arXiv","https://arxiv.org/abs/2612.48487v1","Radiative cooling is a promising passive strategy for dissipating heat into outer space. However, existing radiative coolers face a fundamental challenge in urban heat mitigation. Their specular or diffuse reflection can intensify solar trapping, while omnidirectional thermal emission facilitates longwave radiative exchange with hot canyon surfaces.
+
+ČESKÝ PŘEKLAD:
+Radiativní chlazení je slibná pasivní strategie pro rozptyl tepla do vnějšího prostoru. Nicméně, stávající radiativní chladiče čelí zásadnímu problému v městské tepelné zmírnění. Jejich spkulární nebo difuzní odraz může zintenzivnit sluneční zachytění, zatímco všesměrové tepelné emise usnadňuje dlouhou vlnu radiativní výměnu s horkými kaňonovými povrchy."
+"2026-12-30","Emise","arXiv","https://arxiv.org/abs/2612.48496v1","Climate projections from Earth system models remain computationally expensive, limiting exploration of emission scenarios and mechanistic understanding. Here we develop an AI-based climate emulator that replicates core capabilities of Coupled Model Intercomparison Project 6 (CMIP6) models through a predict-constrain framework. A supervised predictor advances the coupled climate state forward in time, while a diffusion-based constrainer trained on climatological priors refines outputs toward climatically coherent configurations conditioned on...
+
+ČESKÝ PŘEKLAD:
+Klimatické projekce z modelů Earth System zůstávají výpočetně drahé, omezují průzkum emisních scénářů a mechanistické porozumění. Zde vyvíjíme klimatický emulátor založený na AI, který replikuje základní schopnosti modelu Coupled Model Intercomparison Project 6 (CMIP6) modely prostřednictvím predikčně-kontrajnerového rámce. Sledovaný předpověď postupuje svázaný klimatický stav dopředu v čase, zatímco difúzní limitátor vyškolený na klimatologické předchozí vylepšení výstupů směrem k klimaticky soudržným konfiguracím podmíněným..."
+"2026-12-30","Emise","arXiv","https://arxiv.org/abs/2612.48691v1","The microquasar SS 433 drives mildly relativistic jets extending over tens of parsecs, and the recent LHAASO detection of gamma rays above 100 TeV has established it as one of the most compelling Galactic PeVatron candidates. Utilizing deep Chandra observations, we have also resolved the spatial and spectral structure of the nonthermal X-ray knots along the jets, and a subsequent proper-motion analysis has shown that the innermost knots are consistent with standing recollimation shocks, pointing to near-Bohm particle acceleration. Motivated ...
+
+ČESKÝ PŘEKLAD:
+Mikrokvasar SS 433 pohání mírně relativistické trysky, které se rozprostírají přes desítky parseků, a nedávné LHAASO detekce gama záření nad 100 TeV je stanovena jako jeden z nejpřesvědčivějších Galactic PeVatron kandidátů. Využití hluboké Chandra pozorování, jsme také vyřešili prostorovou a spektrální strukturu nontermální X-ray uzlů podél proudů, a následná analýza správného pohybu ukázala, že nejvnitřnější uzly jsou v souladu s stojící rekollimační šoky, ukazující na téměř-Bohm zrychlení částic. Motivovaný ..."
+"2026-12-30","Emise","arXiv","https://arxiv.org/abs/2612.48983v1","Changing a GPU schedule can invalidate several kernels at once. A generator that tracks those dependencies knows what it must repair. Can it also use them to decide which schedule to try next?
+
+ČESKÝ PŘEKLAD:
+Změna plánu GPU může zneplatnit několik jader najednou. Generátor, který sleduje tyto závislosti ví, co musí opravit. Může také použít k rozhodnutí, který plán vyzkoušet další?"
+"2026-12-30","Emise","arXiv","https://arxiv.org/abs/2612.49112v1","On August 21, 2022, the Micro-X sounding rocket made the first astrophysical observation with transition-edge sensor (TES) microcalorimeters in space, measuring a remnant-integrated 0.7--2.5 keV spectrum of the supernova remnant Cassiopeia A (Cas A). Micro-X carries a 128-pixel TES microcalorimeter array read out by time-division multiplexed superconducting quantum interference device (SQUID) amplifiers, with a Wolter Type I X-ray mirror providing a 12~arcmin~$\times$~12~arcmin field of view. The flight demonstrates the TES detector and read...
+
+ČESKÝ PŘEKLAD:
+Dne 21. srpna 2022, Micro-X sondážní raketa udělala první astrofyzikální pozorování s přechodovým snímačem (TES) mikrokalorimetry v prostoru, měření zbytků integrovaných 0.7 --2.5 keV spektra supernova zbytku Cassiopeia A (CAS A). Micro-X nese 128-pixel TES mikrokalorimetr pole čteno časovým dělením multifunkční supravodivé kvantové interference zařízení (SQUID) zesilovače, s Wolter Type I X-ray zrcadlo poskytující 12~arcmin~$\times$~12~arcmin pole pohledu. Let demonstruje detektor TES a číst..."
 "2026-12-29","Klimatická změna","Al Jazeera","https://www.aljazeera.com/news/2026/12/29/climate-change-linked-to-19-of-24-extreme-weather-events-in-2026-report?traffic_source=rss","Heatwaves, fires and floods hit six continents, with El Nino only part of the story, according to a new climate report.
 
 ČESKÝ PŘEKLAD:
