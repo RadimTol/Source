@@ -1,4 +1,412 @@
 ﻿"date","keyword","source","link","abstract"
+"2027-01-01","flood","Crossref/Advances in Space Research","https://doi.org/10.1016/j.asr.2026.09.082",""
+"2027-01-01","flood","Crossref/Advances in Water Resources","https://doi.org/10.1016/j.advwatres.2026.105577",""
+"2027-01-01","flood","Crossref/Advances in Water Resources","https://doi.org/10.1016/j.advwatres.2026.105593",""
+"2027-01-01","climate extremes","Crossref/Agricultural Systems","https://doi.org/10.1016/j.agsy.2026.104931",""
+"2027-01-01","climate extremes","Crossref/Agricultural Systems","https://doi.org/10.1016/j.agsy.2026.105044",""
+"2027-01-01","drought","Crossref/Agricultural Systems","https://doi.org/10.1016/j.agsy.2026.105011",""
+"2027-01-01","drought","Crossref/Agricultural Systems","https://doi.org/10.1016/j.agsy.2026.105042",""
+"2027-01-01","climate extremes","Crossref/Agricultural and Forest Meteorology","https://doi.org/10.1016/j.agrformet.2026.111582",""
+"2027-01-01","climate extremes","Crossref/Agricultural and Forest Meteorology","https://doi.org/10.1016/j.agrformet.2026.111587",""
+"2027-01-01","drought","Crossref/Agricultural and Forest Meteorology","https://doi.org/10.1016/j.agrformet.2026.111590",""
+"2027-01-01","drought","Crossref/Agricultural and Forest Meteorology","https://doi.org/10.1016/j.agrformet.2026.111605",""
+"2027-01-01","drought","Crossref/Agricultural and Forest Meteorology","https://doi.org/10.1016/j.agrformet.2026.111606",""
+"2027-01-01","climate extremes","Crossref/Applied Energy","https://doi.org/10.1016/j.apenergy.2026.129090",""
+"2027-01-01","flood","Crossref/Applied Geography","https://doi.org/10.1016/j.apgeog.2026.104204",""
+"2027-01-01","flood","Crossref/Applied Geography","https://doi.org/10.1016/j.apgeog.2026.104249",""
+"2027-01-01","flood","Crossref/Applied Geography","https://doi.org/10.1016/j.apgeog.2026.104290",""
+"2027-01-01","flood","Crossref/Applied Soft Computing","https://doi.org/10.1016/j.asoc.2026.116526",""
+"2027-01-01","global warming","Crossref/Applied Soil Ecology","https://doi.org/10.1016/j.apsoil.2026.107644",""
+"2027-01-01","global warming","Crossref/Applied Thermal Engineering","https://doi.org/10.1016/j.applthermaleng.2026.134136",""
+"2027-01-01","global warming","Crossref/Applied Thermal Engineering","https://doi.org/10.1016/j.applthermaleng.2026.134396",""
+"2027-01-01","drought","Crossref/Aquatic Botany","https://doi.org/10.1016/j.aquabot.2026.104068",""
+"2027-01-01","climate extremes","Crossref/Artificial Intelligence for the Earth Systems","https://doi.org/10.1175/aies-d-26-0029.1","AbstractRecent advances in deep learning provide new opportunities to substantially reduce the computational cost of producing reliable high-resolution climate projections. For climate downscaling, deep learning emulators are designed to reproduce the main behavior of physics-based regional climate models (RCMs), where they are typically trained on subsets of simulation output. Although training data are not constrained by the limits of historical observations, the practical question of how much data are needed has received limited attention.
+
+ČESKÝ PŘEKLAD:
+AbstraktNejnovější pokroky v hlubokém učení poskytují nové příležitosti k podstatnému snížení výpočetních nákladů na výrobu spolehlivých projekcí klimatu s vysokým rozlišením. Pro snížení klimatu jsou emulátory hlubokého učení navrženy tak, aby reprodukovaly hlavní chování regionálních klimatických modelů založených na fyzice, kde jsou obvykle vyškoleny na podskupinách simulačních výstupů. Přestože údaje o výcviku nejsou omezeny limity historických pozorování, praktická otázka o tom, kolik údajů je potřeba získat omezenou pozornost."
+"2027-01-01","drought","Crossref/Artificial Intelligence in Plant Systems","https://doi.org/10.1016/j.aips.2026.100008",""
+"2027-01-01","climate extremes","Crossref/Atmospheric Environment","https://doi.org/10.1016/j.atmosenv.2026.122494",""
+"2027-01-01","heatwave","Crossref/Atmospheric Environment","https://doi.org/10.1016/j.atmosenv.2026.122452",""
+"2027-01-01","heatwave","Crossref/Atmospheric Environment","https://doi.org/10.1016/j.atmosenv.2026.122490",""
+"2027-01-01","heatwave","Crossref/Atmospheric Environment","https://doi.org/10.1016/j.atmosenv.2026.122504",""
+"2027-01-01","drought","Crossref/Atmospheric Pollution Research","https://doi.org/10.1016/j.apr.2026.103295",""
+"2027-01-01","climate extremes","Crossref/Atmospheric Research","https://doi.org/10.1016/j.atmosres.2026.109244",""
+"2027-01-01","climate extremes","Crossref/Atmospheric Research","https://doi.org/10.1016/j.atmosres.2026.109255",""
+"2027-01-01","climate extremes","Crossref/Atmospheric Research","https://doi.org/10.1016/j.atmosres.2026.109292",""
+"2027-01-01","climate extremes","Crossref/Atmospheric Research","https://doi.org/10.1016/j.atmosres.2026.109341",""
+"2027-01-01","drought","Crossref/Atmospheric Research","https://doi.org/10.1016/j.atmosres.2026.109271",""
+"2027-01-01","drought","Crossref/Atmospheric Research","https://doi.org/10.1016/j.atmosres.2026.109284",""
+"2027-01-01","drought","Crossref/Atmospheric Research","https://doi.org/10.1016/j.atmosres.2026.109332",""
+"2027-01-01","global warming","Crossref/Atmospheric Research","https://doi.org/10.1016/j.atmosres.2026.109288",""
+"2027-01-01","global warming","Crossref/Atmospheric Research","https://doi.org/10.1016/j.atmosres.2026.109298",""
+"2027-01-01","heatwave","Crossref/Atmospheric Research","https://doi.org/10.1016/j.atmosres.2026.109293",""
+"2027-01-01","heatwave","Crossref/Atmospheric Research","https://doi.org/10.1016/j.atmosres.2026.109300",""
+"2027-01-01","heatwave","Crossref/Atmospheric Research","https://doi.org/10.1016/j.atmosres.2026.109339",""
+"2027-01-01","flood","Crossref/Automation in Construction","https://doi.org/10.1016/j.autcon.2026.107382",""
+"2027-01-01","drought","Crossref/Basic and Applied Ecology","https://doi.org/10.1016/j.baae.2026.151900",""
+"2027-01-01","drought","Crossref/Biochemical Engineering Journal","https://doi.org/10.1016/j.bej.2026.110417",""
+"2027-01-01","global warming","Crossref/Biomass and Bioenergy","https://doi.org/10.1016/j.biombioe.2026.109750",""
+"2027-01-01","global warming","Crossref/Building and Environment","https://doi.org/10.1016/j.buildenv.2026.115485",""
+"2027-01-01","global warming","Crossref/Building and Environment","https://doi.org/10.1016/j.buildenv.2026.115514",""
+"2027-01-01","heatwave","Crossref/Building and Environment","https://doi.org/10.1016/j.buildenv.2026.115409",""
+"2027-01-01","drought","Crossref/CATENA","https://doi.org/10.1016/j.catena.2026.110623",""
+"2027-01-01","drought","Crossref/CATENA","https://doi.org/10.1016/j.catena.2026.110734",""
+"2027-01-01","drought","Crossref/CATENA","https://doi.org/10.1016/j.catena.2026.110752",""
+"2027-01-01","global warming","Crossref/CATENA","https://doi.org/10.1016/j.catena.2026.110701",""
+"2027-01-01","heatwave","Crossref/CATENA","https://doi.org/10.1016/j.catena.2026.110697",""
+"2027-01-01","flood","Crossref/Cadernos Metrópole","https://doi.org/10.1590/2236-9996.2027-6868740-en","Abstract This paper reviews the theoretical and methodological perspectives on the relationships between urbanization, hydraulic infrastructures, and flood risk amid climate change challenges. It assumes these elements are co-produced, strengthening their interconnections. The first section critiques infrastructure broadly, while the second highlights two key theoretical approaches.
+
+ČESKÝ PŘEKLAD:
+Abstrakt Tento článek se zabývá teoretickými a metodickými perspektivami vztahů mezi urbanizací, hydraulickými infrastrukturami a povodňovým rizikem uprostřed výzev ke změně klimatu. Předpokládá, že tyto prvky jsou koprodukovány a posilují jejich propojení. První část kritiky infrastruktura široce, zatímco druhá zdůrazňuje dva klíčové teoretické přístupy."
+"2027-01-01","climate extremes","Crossref/Case Studies in Thermal Engineering","https://doi.org/10.1016/j.csite.2026.108796",""
+"2027-01-01","global warming","Crossref/Chemical Science","https://doi.org/10.1039/d6sc07134a","Transition-metal complexes were identified that could catalyze the C–H borylations of the high global warming refrigerant HFC-143a. The optimized catalyst could also selectively borylate HFC-143a in the commercial refrigerant blend R-507A.
+
+ČESKÝ PŘEKLAD:
+Byly identifikovány komplexy transition-metalů, které by mohly katalyzovat koryláty C-glutamického chladiva HFC-143a. Optimalizovaný katalyzátor by také mohl selektivní borylovat HFC-143a v komerční chladící směsi R-507A."
+"2027-01-01","drought","Crossref/City and Environment Interactions","https://doi.org/10.1016/j.cacint.2026.100560",""
+"2027-01-01","flood","Crossref/City and Environment Interactions","https://doi.org/10.1016/j.cacint.2026.100573",""
+"2027-01-01","global warming","Crossref/Clinical Epidemiology and Global Health","https://doi.org/10.1016/j.cegh.2026.102553",""
+"2027-01-01","global warming","Crossref/Clinical Epidemiology and Global Health","https://doi.org/10.1016/j.cegh.2026.102559",""
+"2027-01-01","global warming","Crossref/Clinical Epidemiology and Global Health","https://doi.org/10.1016/j.cegh.2026.102570",""
+"2027-01-01","global warming","Crossref/Clinical Epidemiology and Global Health","https://doi.org/10.1016/j.cegh.2026.102577",""
+"2027-01-01","flood","Crossref/Coastal Engineering","https://doi.org/10.1016/j.coastaleng.2026.105161",""
+"2027-01-01","flood","Crossref/Coastal Engineering","https://doi.org/10.1016/j.coastaleng.2026.105162",""
+"2027-01-01","flood","Crossref/Coastal Engineering","https://doi.org/10.1016/j.coastaleng.2026.105164",""
+"2027-01-01","global warming","Crossref/Cold Regions Science and Technology","https://doi.org/10.1016/j.coldregions.2026.105166",""
+"2027-01-01","climate extremes","Crossref/Computational Statistics & Data Analysis","https://doi.org/10.1016/j.csda.2026.108452",""
+"2027-01-01","flood","Crossref/Computers, Materials & Continua","https://doi.org/10.32604/cmc.2026.092350",""
+"2027-01-01","flood","Crossref/Consciousness and Cognition","https://doi.org/10.1016/j.concog.2026.104183",""
+"2027-01-01","global warming","Crossref/EDUNEXA","https://doi.org/10.51247/0fv77450","El estudio tuvo como objetivo analizar las perspectivas futuras de la inteligencia artificial (IA) en la transformación educativa global, considerando sus oportunidades para fortalecer la innovación, personalización y calidad de los procesos formativos, así como los desafíos relacionados con las brechas digitales, la ética, la gobernanza y la sostenibilidad institucional. Se desarrolló bajo un enfoque cualitativo, con alcance descriptivo-analítico, mediante los métodos analítico-sintético, inductivo-deductivo y hermenéutico. El análisis se s...
+
+ČESKÝ PŘEKLAD:
+El estudio tuvo como objetivo analizar las perspecttivas futuras de la inteligencia umělec (IA) en la transformación eductiva global, considerando sus oportunidades para fortalecer la innovación, personalización y calidad de los procesos formativos, así como los desafíos relacionados con las brechas digitales, la ética, la gobernanza y la sostenibilidad institucional. Se desarrolló bajo un enfoque cualitativo, con alcance describiptivo-analítico, mediante los métódos analítico-sintético, inductivo-deductivo y hermenéutico. El análisisis se se s..."
+"2027-01-01","global warming","Crossref/Earth's Future","https://doi.org/10.1029/2026ef009690","AbstractClimate change and climate‐driven disturbances are reshaping forest ecosystems worldwide, affecting their carbon carrying capacity. Here we quantified potential carbon carrying capacity changes across 10,505 conifer‐dominated watersheds in the western United States under a +2°C warming scenario, using an analog approach to incorporate climate, high‐severity wildfire, and insect mortality. Western forests could lose up to 54.0% of their current carbon stocks of 4,322 TgC, with fire (35.2%), climate (11.2%), and insects (7.6%) jointly ...
+
+ČESKÝ PŘEKLAD:
+AbstraktKlimatické změny a klimatické poruchy přetvářejí lesní ekosystémy po celém světě, které ovlivňují jejich kapacitu pro přepravu uhlíku. Zde jsme kvantifikovali možné změny kapacity pro přepravu uhlíku v rozmezí 10,505 vodovodů dominovaných v západních Spojených státech pod scénářem ohřívání +2°C, pomocí analogového přístupu k začlenění klimatu, vysoce severity divokého ohně a úmrtnosti hmyzu. Západní lesy by mohly ztratit až 54,0% svých současných zásob uhlíku ve výši 4 322 TgC, při požáru (35,2%), klimatu (11,2%) a hmyzu (7,6%) společně ..."
+"2027-01-01","global warming","Crossref/Earth-Science Reviews","https://doi.org/10.1016/j.earscirev.2026.105751",""
+"2027-01-01","global warming","Crossref/Earth-Science Reviews","https://doi.org/10.1016/j.earscirev.2026.105777",""
+"2027-01-01","climate extremes","Crossref/Ecohydrology & Hydrobiology","https://doi.org/10.1016/j.ecohyd.2026.100852",""
+"2027-01-01","climate extremes","Crossref/Ecological Economics","https://doi.org/10.1016/j.ecolecon.2026.109222",""
+"2027-01-01","flood","Crossref/Ecological Economics","https://doi.org/10.1016/j.ecolecon.2026.109205",""
+"2027-01-01","climate extremes","Crossref/Ecological Indicators","https://doi.org/10.1016/j.ecolind.2026.115956",""
+"2027-01-01","climate extremes","Crossref/Ecological Indicators","https://doi.org/10.1016/j.ecolind.2026.116026",""
+"2027-01-01","climate extremes","Crossref/Ecological Indicators","https://doi.org/10.1016/j.ecolind.2026.116128",""
+"2027-01-01","drought","Crossref/Ecological Indicators","https://doi.org/10.1016/j.ecolind.2026.115995",""
+"2027-01-01","drought","Crossref/Ecological Indicators","https://doi.org/10.1016/j.ecolind.2026.115998",""
+"2027-01-01","drought","Crossref/Ecological Indicators","https://doi.org/10.1016/j.ecolind.2026.115999",""
+"2027-01-01","drought","Crossref/Ecological Indicators","https://doi.org/10.1016/j.ecolind.2026.116028",""
+"2027-01-01","drought","Crossref/Ecological Indicators","https://doi.org/10.1016/j.ecolind.2026.116039",""
+"2027-01-01","drought","Crossref/Ecological Indicators","https://doi.org/10.1016/j.ecolind.2026.116045",""
+"2027-01-01","drought","Crossref/Ecological Indicators","https://doi.org/10.1016/j.ecolind.2026.116046",""
+"2027-01-01","drought","Crossref/Ecological Indicators","https://doi.org/10.1016/j.ecolind.2026.116086",""
+"2027-01-01","drought","Crossref/Ecological Indicators","https://doi.org/10.1016/j.ecolind.2026.116118",""
+"2027-01-01","flood","Crossref/Ecological Indicators","https://doi.org/10.1016/j.ecolind.2026.116083",""
+"2027-01-01","global warming","Crossref/Ecological Indicators","https://doi.org/10.1016/j.ecolind.2026.116041",""
+"2027-01-01","climate extremes","Crossref/Energy","https://doi.org/10.1016/j.energy.2026.143334",""
+"2027-01-01","heatwave","Crossref/Energy","https://doi.org/10.1016/j.energy.2026.143377",""
+"2027-01-01","climate extremes","Crossref/Energy Economics","https://doi.org/10.1016/j.eneco.2026.109751",""
+"2027-01-01","flood","Crossref/Energy Engineering","https://doi.org/10.32604/ee.2026.085297",""
+"2027-01-01","climate extremes","Crossref/Energy Policy","https://doi.org/10.1016/j.enpol.2026.115620",""
+"2027-01-01","global warming","Crossref/Energy Policy","https://doi.org/10.1016/j.enpol.2026.115655",""
+"2027-01-01","climate extremes","Crossref/Energy Research & Social Science","https://doi.org/10.1016/j.erss.2026.105150",""
+"2027-01-01","heatwave","Crossref/Energy and Buildings","https://doi.org/10.1016/j.enbuild.2026.118442",""
+"2027-01-01","flood","Crossref/Engineering Failure Analysis","https://doi.org/10.1016/j.engfailanal.2026.111594",""
+"2027-01-01","flood","Crossref/Engineering Structures","https://doi.org/10.1016/j.engstruct.2026.123954",""
+"2027-01-01","global warming","Crossref/Environment International","https://doi.org/10.1016/j.envint.2026.110674",""
+"2027-01-01","flood","Crossref/Environmental Development","https://doi.org/10.1016/j.envdev.2026.101574",""
+"2027-01-01","climate extremes","Crossref/Environmental Impact Assessment Review","https://doi.org/10.1016/j.eiar.2026.108660",""
+"2027-01-01","climate extremes","Crossref/Environmental Impact Assessment Review","https://doi.org/10.1016/j.eiar.2026.108665",""
+"2027-01-01","climate extremes","Crossref/Environmental Impact Assessment Review","https://doi.org/10.1016/j.eiar.2026.108672",""
+"2027-01-01","flood","Crossref/Environmental Impact Assessment Review","https://doi.org/10.1016/j.eiar.2026.108653",""
+"2027-01-01","flood","Crossref/Environmental Impact Assessment Review","https://doi.org/10.1016/j.eiar.2026.108656",""
+"2027-01-01","climate extremes","Crossref/Environmental Modelling & Software","https://doi.org/10.1016/j.envsoft.2026.107213",""
+"2027-01-01","flood","Crossref/Environmental Modelling & Software","https://doi.org/10.1016/j.envsoft.2026.107206",""
+"2027-01-01","flood","Crossref/Environmental Modelling & Software","https://doi.org/10.1016/j.envsoft.2026.107221",""
+"2027-01-01","flood","Crossref/Environmental Modelling & Software","https://doi.org/10.1016/j.envsoft.2026.107246",""
+"2027-01-01","flood","Crossref/Environmental Modelling & Software","https://doi.org/10.1016/j.envsoft.2026.107248",""
+"2027-01-01","flood","Crossref/Environmental Research","https://doi.org/10.1016/j.envres.2026.126133",""
+"2027-01-01","flood","Crossref/Environmental Science & Policy","https://doi.org/10.1016/j.envsci.2026.104566",""
+"2027-01-01","global warming","Crossref/Environmental Toxicology and Pharmacology","https://doi.org/10.1016/j.etap.2026.105244",""
+"2027-01-01","drought","Crossref/Environmental and Experimental Botany","https://doi.org/10.1016/j.envexpbot.2026.106527",""
+"2027-01-01","drought","Crossref/Environmental and Experimental Botany","https://doi.org/10.1016/j.envexpbot.2026.106533",""
+"2027-01-01","drought","Crossref/Environmental and Experimental Botany","https://doi.org/10.1016/j.envexpbot.2026.106542",""
+"2027-01-01","drought","Crossref/Environmental and Experimental Botany","https://doi.org/10.1016/j.envexpbot.2026.106544",""
+"2027-01-01","drought","Crossref/Environmental and Experimental Botany","https://doi.org/10.1016/j.envexpbot.2026.106546",""
+"2027-01-01","drought","Crossref/Environmental and Experimental Botany","https://doi.org/10.1016/j.envexpbot.2026.106548",""
+"2027-01-01","drought","Crossref/Environmental and Experimental Botany","https://doi.org/10.1016/j.envexpbot.2026.106555",""
+"2027-01-01","drought","Crossref/Environmental and Experimental Botany","https://doi.org/10.1016/j.envexpbot.2026.106556",""
+"2027-01-01","drought","Crossref/Environmental and Experimental Botany","https://doi.org/10.1016/j.envexpbot.2026.106558",""
+"2027-01-01","flood","Crossref/Expert Systems with Applications","https://doi.org/10.1016/j.eswa.2026.134041",""
+"2027-01-01","flood","Crossref/Falcons Journal of Advanced Research","https://doi.org/10.63287/748127",""
+"2027-01-01","climate extremes","Crossref/Faraday Discussions","https://doi.org/10.1039/d6fd00147e","Transpassive corrosion of Cr-containing alloys is generally associated with oxidation of protective Cr(III) species to soluble Cr(VI), but the extent to which alloy chemistry governs the subsequent loss of protection...
+
+ČESKÝ PŘEKLAD:
+Transpasivní koroze slitin obsahujících Cr je obecně spojena s oxidací ochranných druhů Cr(III) k rozpustné Cr(VI), ale rozsah, v jakém chemie slitiny upravuje následnou ztrátu ochrany..."
+"2027-01-01","climate extremes","Crossref/Finance Research Letters","https://doi.org/10.1016/j.frl.2026.111167",""
+"2027-01-01","global warming","Crossref/Fisheries Research","https://doi.org/10.1016/j.fishres.2026.107976",""
+"2027-01-01","drought","Crossref/Food Policy","https://doi.org/10.1016/j.foodpol.2026.103234",""
+"2027-01-01","drought","Crossref/Forest Ecology and Management","https://doi.org/10.1016/j.foreco.2026.124383",""
+"2027-01-01","drought","Crossref/Forest Ecology and Management","https://doi.org/10.1016/j.foreco.2026.124389",""
+"2027-01-01","drought","Crossref/Forest Ecology and Management","https://doi.org/10.1016/j.foreco.2026.124393",""
+"2027-01-01","global warming","Crossref/Fuel Processing Technology","https://doi.org/10.1016/j.fuproc.2026.108722",""
+"2027-01-01","drought","Crossref/Geoderma","https://doi.org/10.1016/j.geoderma.2026.118167",""
+"2027-01-01","drought","Crossref/Geoderma","https://doi.org/10.1016/j.geoderma.2026.118177",""
+"2027-01-01","climate extremes","Crossref/Geoforum","https://doi.org/10.1016/j.geoforum.2026.104904",""
+"2027-01-01","flood","Crossref/Geoforum","https://doi.org/10.1016/j.geoforum.2026.104921",""
+"2027-01-01","flood","Crossref/Geoscience Frontiers","https://doi.org/10.1016/j.gsf.2026.102431",""
+"2027-01-01","global warming","Crossref/Global Ecology and Conservation","https://doi.org/10.1016/j.gecco.2026.e04550",""
+"2027-01-01","global warming","Crossref/Global Storytelling: Journal of Digital and Moving Images","https://doi.org/10.3998/gs.11422",""
+"2027-01-01","global warming","Crossref/Global and Planetary Change","https://doi.org/10.1016/j.gloplacha.2026.105737",""
+"2027-01-01","global warming","Crossref/Global and Planetary Change","https://doi.org/10.1016/j.gloplacha.2026.105760",""
+"2027-01-01","global warming","Crossref/Global and Planetary Change","https://doi.org/10.1016/j.gloplacha.2026.105788",""
+"2027-01-01","global warming","Crossref/Global and Planetary Change","https://doi.org/10.1016/j.gloplacha.2026.105792",""
+"2027-01-01","global warming","Crossref/Global and Planetary Change","https://doi.org/10.1016/j.gloplacha.2026.105795",""
+"2027-01-01","global warming","Crossref/Global and Planetary Change","https://doi.org/10.1016/j.gloplacha.2026.105805",""
+"2027-01-01","global warming","Crossref/Global and Planetary Change","https://doi.org/10.1016/j.gloplacha.2026.105810",""
+"2027-01-01","global warming","Crossref/Global and Planetary Change","https://doi.org/10.1016/j.gloplacha.2026.105821",""
+"2027-01-01","global warming","Crossref/Global and Planetary Change","https://doi.org/10.1016/j.gloplacha.2026.105831",""
+"2027-01-01","heatwave","Crossref/Global and Planetary Change","https://doi.org/10.1016/j.gloplacha.2026.105793",""
+"2027-01-01","global warming","Crossref/Harmful Algae","https://doi.org/10.1016/j.hal.2026.103263",""
+"2027-01-01","drought","Crossref/Hydrology Research","https://doi.org/10.1016/j.hydrch.2026.100075",""
+"2027-01-01","flood","Crossref/Hydrology Research","https://doi.org/10.1016/j.hydrch.2026.100063",""
+"2027-01-01","flood","Crossref/Hydrology Research","https://doi.org/10.1016/j.hydrch.2026.100066",""
+"2027-01-01","heatwave","Crossref/IEEE Transactions on Geoscience and Remote Sensing","https://doi.org/10.1109/tgrs.2026.3764447",""
+"2027-01-01","flood","Crossref/ISPRS Journal of Photogrammetry and Remote Sensing","https://doi.org/10.1016/j.isprsjprs.2026.10.041",""
+"2027-01-01","flood","Crossref/ISPRS Journal of Photogrammetry and Remote Sensing","https://doi.org/10.1016/j.isprsjprs.2026.10.045",""
+"2027-01-01","drought","Crossref/Industrial Crops and Products","https://doi.org/10.1016/j.indcrop.2026.124903",""
+"2027-01-01","drought","Crossref/Industrial Crops and Products","https://doi.org/10.1016/j.indcrop.2026.124913",""
+"2027-01-01","drought","Crossref/Industrial Crops and Products","https://doi.org/10.1016/j.indcrop.2026.124944",""
+"2027-01-01","drought","Crossref/Industrial Crops and Products","https://doi.org/10.1016/j.indcrop.2026.124995",""
+"2027-01-01","drought","Crossref/Industrial Crops and Products","https://doi.org/10.1016/j.indcrop.2026.124997",""
+"2027-01-01","drought","Crossref/Industrial Crops and Products","https://doi.org/10.1016/j.indcrop.2026.125048",""
+"2027-01-01","climate extremes","Crossref/Intelligent Climate and Eco-Environment","https://doi.org/10.1016/j.icee.2026.100020",""
+"2027-01-01","flood","Crossref/International Journal of Advances in Hydraulics and Wastewater Engineering","https://doi.org/10.65900/ijahwe.2027.v01i01.002","The fundamental objectives of this work is to derive a novel model, train, fit the developed model into five selected historical de-trended flood datasets using MATLAB. The application of the developed Model using the developed Plotting Position Formula, gave Nash–Sutcliffe Efficiency, Coefficient of Determination, Relative BIAS, Relative Root Mean Square Error, Normalized Root Mean Square Error and Index of Agreement performance of Navasota(x=5), Onitsha(x=1), Aboh(x=1), Guadalupe(x=2) and Bhima(x=2) hydrological gauged stations as (0.95, 0...
+
+ČESKÝ PŘEKLAD:
+Základními cíli této práce je odvozovat nový model, vlak, fit vyvinutý model do pěti vybraných historických de-trended povodňových souborů pomocí MATLAB. Použití vyvinutého modelu pomocí vyvinuté Pcing Position Formule, dal NashÓSutcliffe účinnost, Koeficient stanovení, Relativní BIAS, Relativní Root Mean Square Error, Normalizované Root Mean Square Error and Index of Agreement performance of Navasota(x=5), Onitsha(x=1), Aboh(x=1), Guadalupe(x=2) a Bhima(x=2) hydrological ctered stations as (0,95, 0..."
+"2027-01-01","drought","Crossref/International Journal of Biological Macromolecules","https://doi.org/10.1016/j.ijbiomac.2026.155408",""
+"2027-01-01","flood","Crossref/International Journal of Disaster Risk Reduction","https://doi.org/10.1016/j.ijdrr.2026.106610",""
+"2027-01-01","flood","Crossref/International Journal of Disaster Risk Reduction","https://doi.org/10.1016/j.ijdrr.2026.106632",""
+"2027-01-01","flood","Crossref/International Journal of Disaster Risk Reduction","https://doi.org/10.1016/j.ijdrr.2026.106644",""
+"2027-01-01","global warming","Crossref/International Journal of Global Warming","https://doi.org/10.1504/ijgw.2027.10080040",""
+"2027-01-01","global warming","Crossref/International Journal of Global Warming","https://doi.org/10.1504/ijgw.2027.10080296",""
+"2027-01-01","global warming","Crossref/International Journal of Global Warming","https://doi.org/10.1504/ijgw.2027.10080457",""
+"2027-01-01","global warming","Crossref/International Journal of Global Warming","https://doi.org/10.1504/ijgw.2027.10080819",""
+"2027-01-01","global warming","Crossref/International Journal of Global Warming","https://doi.org/10.1504/ijgw.2027.10080883",""
+"2027-01-01","global warming","Crossref/International Journal of Global Warming","https://doi.org/10.1504/ijgw.2027.10080889",""
+"2027-01-01","global warming","Crossref/International Journal of Global Warming","https://doi.org/10.1504/ijgw.2027.10080914",""
+"2027-01-01","global warming","Crossref/International Journal of Global Warming","https://doi.org/10.1504/ijgw.2027.10080942",""
+"2027-01-01","global warming","Crossref/International Journal of Global Warming","https://doi.org/10.1504/ijgw.2027.10081015",""
+"2027-01-01","global warming","Crossref/International Journal of Global Warming","https://doi.org/10.1504/ijgw.2027.10081028",""
+"2027-01-01","global warming","Crossref/International Journal of Global Warming","https://doi.org/10.1504/ijgw.2027.10081058",""
+"2027-01-01","global warming","Crossref/International Journal of Global Warming","https://doi.org/10.1504/ijgw.2027.10081200",""
+"2027-01-01","global warming","Crossref/International Journal of Global Warming","https://doi.org/10.1504/ijgw.2027.10081246",""
+"2027-01-01","global warming","Crossref/International Journal of Global Warming","https://doi.org/10.1504/ijgw.2027.10081436",""
+"2027-01-01","global warming","Crossref/International Journal of Global Warming","https://doi.org/10.1504/ijgw.2027.10081489",""
+"2027-01-01","global warming","Crossref/International Journal of Global Warming","https://doi.org/10.1504/ijgw.2027.10081495",""
+"2027-01-01","global warming","Crossref/International Journal of Global Warming","https://doi.org/10.1504/ijgw.2027.10081713",""
+"2027-01-01","global warming","Crossref/International Journal of Global Warming","https://doi.org/10.1504/ijgw.2027.10082186",""
+"2027-01-01","global warming","Crossref/International Journal of Global Warming","https://doi.org/10.1504/ijgw.2027.10082188",""
+"2027-01-01","global warming","Crossref/International Journal of Global Warming","https://doi.org/10.1504/ijgw.2027.10082301",""
+"2027-01-01","global warming","Crossref/International Journal of Global Warming","https://doi.org/10.1504/ijgw.2027.10082502",""
+"2027-01-01","global warming","Crossref/International Journal of Global Warming","https://doi.org/10.1504/ijgw.2027.10082642",""
+"2027-01-01","global warming","Crossref/International Journal of Global Warming","https://doi.org/10.1504/ijgw.2027.10082754",""
+"2027-01-01","global warming","Crossref/International Journal of Global Warming","https://doi.org/10.1504/ijgw.2027.10082755",""
+"2027-01-01","global warming","Crossref/International Journal of Global Warming","https://doi.org/10.1504/ijgw.2027.10082806",""
+"2027-01-01","global warming","Crossref/International Journal of Global Warming","https://doi.org/10.1504/ijgw.2027.10082838",""
+"2027-01-01","global warming","Crossref/International Journal of Global Warming","https://doi.org/10.1504/ijgw.2027.10082951",""
+"2027-01-01","global warming","Crossref/International Journal of Global Warming","https://doi.org/10.1504/ijgw.2027.10082958",""
+"2027-01-01","global warming","Crossref/International Journal of Global Warming","https://doi.org/10.1504/ijgw.2027.10082975",""
+"2027-01-01","flood","Crossref/International Journal of Hydrogen Energy","https://doi.org/10.1016/j.ijhydene.2026.159483",""
+"2027-01-01","drought","Crossref/International Journal of Hydrology Science and Technology","https://doi.org/10.1504/ijhst.2027.10082739",""
+"2027-01-01","drought","Crossref/International Journal of Hygiene and Environmental Health","https://doi.org/10.1016/j.ijheh.2026.114947",""
+"2027-01-01","heatwave","Crossref/International Journal of Hygiene and Environmental Health","https://doi.org/10.1016/j.ijheh.2026.114944",""
+"2027-01-01","global warming","Crossref/International Journal of Refrigeration","https://doi.org/10.1016/j.ijrefrig.2026.107211",""
+"2027-01-01","climate extremes","Crossref/International Review of Economics & Finance","https://doi.org/10.1016/j.iref.2026.106287",""
+"2027-01-01","drought","Crossref/JOURNAL OF NATURAL RESOURCES","https://doi.org/10.31497/zrzyxb.20270308",""
+"2027-01-01","drought","Crossref/Journal of African Earth Sciences","https://doi.org/10.1016/j.jafrearsci.2026.106447",""
+"2027-01-01","flood","Crossref/Journal of African Earth Sciences","https://doi.org/10.1016/j.jafrearsci.2026.106381",""
+"2027-01-01","flood","Crossref/Journal of African Earth Sciences","https://doi.org/10.1016/j.jafrearsci.2026.106401",""
+"2027-01-01","climate extremes","Crossref/Journal of Arid Environments","https://doi.org/10.1016/j.jaridenv.2026.105727",""
+"2027-01-01","drought","Crossref/Journal of Arid Environments","https://doi.org/10.1016/j.jaridenv.2026.105737",""
+"2027-01-01","drought","Crossref/Journal of Arid Environments","https://doi.org/10.1016/j.jaridenv.2026.105790",""
+"2027-01-01","drought","Crossref/Journal of Atmospheric and Solar-Terrestrial Physics","https://doi.org/10.1016/j.jastp.2026.107043",""
+"2027-01-01","heatwave","Crossref/Journal of Cleaner Production","https://doi.org/10.1016/j.jclepro.2026.150131",""
+"2027-01-01","climate extremes","Crossref/Journal of Climate","https://doi.org/10.1175/jcli-4001cover",""
+"2027-01-01","climate extremes","Crossref/Journal of Climate","https://doi.org/10.1175/jcli-d-25-0457.1","AbstractTree-ring chronologies were used to reconstruct growing-season precipitation for the North American Corn Belt from 1182 to 2023 CE. The reconstruction explains close to 60% of the variance in instrumental May–July precipitation totals (1901–2014) and reproduces the teleconnections with circulation and surface climate variables detected in the instrumental precipitation data, substantiating the skill of the reconstruction and indicating episodic co-occurrence of drought between major crop production regions of the central United State...
+
+ČESKÝ PŘEKLAD:
+AbstraktTree-ring chronologies byly použity k rekonstrukci rostoucí sezóny srážení pro severoamerický kukuřičný pás v letech 1182 až 2023 CE. Rekonstrukce vysvětluje téměř 60% rozptylu v instrumentálním květnovém srážkách celkem (1901/2014) a reprodukuje telekonexe s cirkulací a povrchovými klimatickými proměnnými zjištěnými v přístrojových srážkách dat, což dokládá schopnost rekonstrukce a naznačuje epizodický ko-příběh sucha mezi hlavními pěstiteli plodin středního Spojeného státu..."
+"2027-01-01","climate extremes","Crossref/Journal of Climate","https://doi.org/10.1175/jcli-d-25-0501.1","Abstract Polar amplification is a well-documented phenomenon driven by multiple feedback mechanisms, with latent heat transport (LHT) playing a role that is often underestimated. Although the total atmospheric energy transport into polar regions remains nearly unchanged in warming scenarios, compensating changes in dry static and latent energy transport interact with polar-amplified surface warming: Dry static energy transport generally decreases due to a reduction in meridional temperature gradient, while the latent energy transport increas...
+
+ČESKÝ PŘEKLAD:
+Abstrakt Polar amplification je dobře zdokumentovaný jev poháněný několika zpětnovazebními mechanismy, s latentní tepelnou dopravou (LHT) hrající roli, která je často podceňována. Přestože celková přeprava atmosférické energie do polárních oblastí zůstává téměř beze změny v scénářích oteplování, kompenzující změny v suché statické a latentní energetické dopravě interagují s polárním amplifikovaným oteplováním povrchu: Suchá statická energetická doprava se obecně snižuje v důsledku snížení meridionového teplotního gradientu, zatímco latentní přenos energie se zvětšuje..."
+"2027-01-01","climate extremes","Crossref/Journal of Climate","https://doi.org/10.1175/jcli-d-26-0020.1","Abstract The Tibetan Plateau (TP) has a profound influence on the Asian dust cycle through dynamic and thermal effects, yet quantification of the impacts of these effects remains inadequate. This study employed the Regional Climate Model (RegCM4) to systematically quantify the impacts of the two effects of the TP on the dust cycle across six major Asian deserts through numerical experiments. The simulated results revealed that the dynamic effect suppresses springtime dust emission in the Taklimakan Desert by more than 500 mg m −2 day −1 but ...
+
+ČESKÝ PŘEKLAD:
+Abstrakt Tibetská plošina (TP) má hluboký vliv na asijský prachový cyklus prostřednictvím dynamických a tepelných efektů, ale kvantifikace dopadů těchto účinků zůstává nedostatečná. Tato studie využívala regionální klimatický model (RegCM4) k systematické kvantifikaci dopadů obou účinků TP na prachový cyklus v šesti hlavních asijských pouštích prostřednictvím numerických experimentů. Simulované výsledky ukázaly, že dynamický efekt potlačuje emise prachu v taklimakanské poušti o více než 500 mg m −2 den −1 ale ..."
+"2027-01-01","climate extremes","Crossref/Journal of Climate","https://doi.org/10.1175/jcli-d-26-0053.1","AbstractExtreme precipitation events can cause devastating floods and societal impacts, but the physical controls on how atmospheric moisture and event duration combine to set the largest accumulations remain poorly understood. In this study, we use 1-h accumulated precipitation and column-integrated water vapor from the HCLIM38 high-resolution model over Europe to evaluate how precipitation accumulations are modulated by the duration of events. We find a nonmonotonic relationship between extreme event duration and water vapor, which follows...
+
+ČESKÝ PŘEKLAD:
+AbstraktExtrémní srážky mohou způsobit zničující záplavy a společenské dopady, ale fyzické kontroly, jak se atmosférická vlhkost a doba trvání událostí kombinují, aby se nastavily největší akumulace zůstávají špatně pochopeny. V této studii, používáme 1-h nahromaděné srážky a kolony-integrované vodní páry z HCLIM38 modelu vysoké rozlišení v Evropě k vyhodnocení, jak jsou akumulace srážek modulovány podle trvání událostí. Nacházíme nonmonotonický vztah mezi extrémním trváním událostí a vodní párou, který následuje..."
+"2027-01-01","global warming","Crossref/Journal of Climate","https://doi.org/10.1175/jcli-d-26-0014.1","AbstractUnder global warming, land surfaces have warmed substantially faster than the oceans, leading to widespread drying across most continental regions. However, across South Asia, an anomalous trend of moistening, indicated by an increase in surface relative humidity (RH), has been observed in recent decades despite continued land surface warming. We find that this moistening pattern is consistently evident in multiple observational, reanalysis, and station-based datasets and is also present in the CMIP6 multimodel mean, indicating that ...
+
+ČESKÝ PŘEKLAD:
+AbstraktPod globálním oteplováním se povrchy půdy podstatně zahřívaly rychleji než oceány, což vedlo k rozsáhlému sušení ve většině kontinentálních oblastí. Nicméně, v jižní Asii, anomální trend zvlhčování, indikovaný zvýšením relativní vlhkosti povrchu (RH), byl pozorován v posledních desetiletích navzdory pokračujícímu oteplování povrchu půdy. Zjistili jsme, že tento hydratační vzor je důsledně patrný v mnoha pozorovacích, reanalýzy, a stanice-založené soubory a je také přítomen v multimodel CMIP6, což naznačuje, že ..."
+"2027-01-01","heatwave","Crossref/Journal of Climate","https://doi.org/10.1175/jcli-d-26-0001.1","AbstractThis study investigates the seasonal characteristics and physical drivers of marine heatwave (MHW) intensity trends in the South China Sea (SCS) during 1993–2022. Results reveal a robust, seasonally consistent north–south divergent pattern: MHW intensity has intensified pronouncedly in the northern and northwestern SCS while declining on decadal time scales in the southwestern basin, forming a “rich get richer, poor get poorer” contrast. Mixed-layer heat budget diagnostics show that enhanced net surface heat flux (Qnet), driven by in...
+
+ČESKÝ PŘEKLAD:
+AbstraktTato studie zkoumá sezonní charakteristiky a fyzické jezdce na vlnách mořské veder (MHW) trendy intenzity v Jihočínském moři (SCS) v průběhu roku 1993 [63]2022. Výsledky ukazují robustní, sezónně konzistentní severozápadně odlišný vzor: MHW intenzita výrazně posílila v severní a severozápadní SCS, zatímco klesající na dekadální časové stupnice v jihozápadní oblasti, tvořící ÖRich zbohatnout, chudší dostat chudší kontrast. Smíšená-vrstvý tepelný rozpočet diagnostika ukazuje, že zvýšení čistého toku tepla (Qnet), poháněný v..."
+"2027-01-01","heatwave","Crossref/Journal of Climate","https://doi.org/10.1175/jcli-d-26-0002.1","AbstractThe duration of marine heatwaves (MHWs) determines the cumulative thermal stress imposed on marine organisms, thereby strongly influencing the severity of ecological consequences. Recently, day-to-day ocean memory, quantified by a first-order sea surface temperature (SST) autocorrelation model, has been found as an effective metric to depict the duration of MHWs, due to its consistent climatological distribution and trends with MHW duration in the observations. However, the relative importance of external forcing and internal variabi...
+
+ČESKÝ PŘEKLAD:
+AbstraktDélka mořských veder (MHWs) určuje kumulativní tepelný tlak kladený na mořské organismy, čímž silně ovlivňuje závažnost ekologických důsledků. Nedávno, každodenní mořská paměť, kvantifikovaná první-objednat mořskou povrchovou teplotu (SST) autokorrelační model, byla zjištěna jako efektivní metrika zobrazující dobu trvání MHWs, vzhledem k jeho konzistentní klimatologické rozložení a trendy s MHW trvání v pozorování. Nicméně, relativní význam vnějšího tlaku a vnitřní variabi..."
+"2027-01-01","climate extremes","Crossref/Journal of Corporate Finance","https://doi.org/10.1016/j.jcorpfin.2026.103107",""
+"2027-01-01","drought","Crossref/Journal of Environmental Management","https://doi.org/10.1016/j.jenvman.2026.131654",""
+"2027-01-01","drought","Crossref/Journal of Environmental Management","https://doi.org/10.1016/j.jenvman.2026.131729",""
+"2027-01-01","flood","Crossref/Journal of Environmental Management","https://doi.org/10.1016/j.jenvman.2026.131453",""
+"2027-01-01","flood","Crossref/Journal of Environmental Management","https://doi.org/10.1016/j.jenvman.2026.131547",""
+"2027-01-01","flood","Crossref/Journal of Environmental Management","https://doi.org/10.1016/j.jenvman.2026.131588",""
+"2027-01-01","global warming","Crossref/Journal of Environmental Management","https://doi.org/10.1016/j.jenvman.2026.131725",""
+"2027-01-01","global warming","Crossref/Journal of Environmental Sciences","https://doi.org/10.1016/j.jes.2026.03.011",""
+"2027-01-01","global warming","Crossref/Journal of Experimental Marine Biology and Ecology","https://doi.org/10.1016/j.jembe.2026.152235",""
+"2027-01-01","climate extremes","Crossref/Journal of Formal and Informal Sectors","https://doi.org/10.64907/xkmf.v7i1.jfis.1","Generative artificial intelligence can support the production of climate visuals, but favourable evaluations of such assistance do not establish improved climate knowledge. This study examines the relationship between perceived AI assistance for visual climate communication and climate awareness orientation in Bangladesh. The supplied Group Q 03 database contains 385 adult respondents; 294 reporting current student status constitute the primary sample.
+
+ČESKÝ PŘEKLAD:
+Generativní umělá inteligence může podpořit tvorbu klimatických vizuálních údajů, ale příznivá hodnocení takové pomoci nezakládají lepší znalosti o klimatu. Tato studie zkoumá vztah mezi vnímanou pomocí AI pro vizuální komunikaci v oblasti klimatu a orientací na zvyšování povědomí o klimatu v Bangladéši. Dodaná databáze Q 03 obsahuje 385 dospělých respondentů; 294 současných studentů představuje primární vzorek."
+"2027-01-01","global warming","Crossref/Journal of Hazardous Materials","https://doi.org/10.1016/j.jhazmat.2026.144678",""
+"2027-01-01","flood","Crossref/Journal of Hydraulic Engineering","https://doi.org/10.1061/jhend8.hyeng-14891","Abstract This study investigates the hydrodynamic and sediment-transport dynamics during a flash flood that occurred on February 23, 2024, in the San Antonio River, a tributary of the San Roque Reservoir in Córdoba, Argentina. Such events pose a significant hazard in urban and recreational rivers; however, their transient processes remain poorly understood, particularly regarding the onset of bed-load transport and the vulnerability of exposed individuals. High-resolution, stationary measurements were collected using an Acoustic Doppler Curr...
+
+ČESKÝ PŘEKLAD:
+Abstrakt Tato studie zkoumá dynamiku hydrodynamické a sedimentové dopravy během bleskové záplavy, ke které došlo 23. února 2024, v řece San Antonio, přítok San Roque Reservoir v Córdobě v Argentině. Takové události představují významné nebezpečí v městských a rekreačních řekách; jejich přechodné procesy však zůstávají špatně chápány, zejména pokud jde o nástup dopravy na lůžko a zranitelnost exponovaných jedinců. Vysoká rozlišení, stacionární měření byly shromážděny pomocí Acoustic Doppler Curr..."
+"2027-01-01","drought","Crossref/Journal of Hydrology","https://doi.org/10.1016/j.jhydrol.2026.136735",""
+"2027-01-01","drought","Crossref/Journal of Hydrology","https://doi.org/10.1016/j.jhydrol.2026.136736",""
+"2027-01-01","drought","Crossref/Journal of Hydrology","https://doi.org/10.1016/j.jhydrol.2026.136744",""
+"2027-01-01","drought","Crossref/Journal of Hydrology","https://doi.org/10.1016/j.jhydrol.2026.136787",""
+"2027-01-01","drought","Crossref/Journal of Hydrology","https://doi.org/10.1016/j.jhydrol.2026.136795",""
+"2027-01-01","drought","Crossref/Journal of Hydrology","https://doi.org/10.1016/j.jhydrol.2026.136805",""
+"2027-01-01","drought","Crossref/Journal of Hydrology","https://doi.org/10.1016/j.jhydrol.2026.136849",""
+"2027-01-01","flood","Crossref/Journal of Hydrology","https://doi.org/10.1016/j.jhydrol.2026.136730",""
+"2027-01-01","flood","Crossref/Journal of Hydrology","https://doi.org/10.1016/j.jhydrol.2026.136750",""
+"2027-01-01","flood","Crossref/Journal of Hydrology","https://doi.org/10.1016/j.jhydrol.2026.136755",""
+"2027-01-01","flood","Crossref/Journal of Hydrology","https://doi.org/10.1016/j.jhydrol.2026.136786",""
+"2027-01-01","flood","Crossref/Journal of Hydrology","https://doi.org/10.1016/j.jhydrol.2026.136803",""
+"2027-01-01","flood","Crossref/Journal of Hydrology","https://doi.org/10.1016/j.jhydrol.2026.136809",""
+"2027-01-01","flood","Crossref/Journal of Hydrology","https://doi.org/10.1016/j.jhydrol.2026.136857",""
+"2027-01-01","global warming","Crossref/Journal of Hydrology","https://doi.org/10.1016/j.jhydrol.2026.136802",""
+"2027-01-01","global warming","Crossref/Journal of Hydrology","https://doi.org/10.1016/j.jhydrol.2026.136817",""
+"2027-01-01","drought","Crossref/Journal of Plant Physiology","https://doi.org/10.1016/j.jplph.2026.154936",""
+"2027-01-01","drought","Crossref/Journal of Plant Physiology","https://doi.org/10.1016/j.jplph.2026.154940",""
+"2027-01-01","flood","Crossref/Journal of Radiation and Nuclear Applications","https://doi.org/10.18576/jrna/120102",""
+"2027-01-01","climate extremes","Crossref/Journal of Science and Technology (Ghana)","https://doi.org/10.4314/just.v45i1.5","Borehole lithologic logs, Schlumberger Vertical Electrical Soundings (VES) as well as pumping test data been used to investigate the aquifer parameters of the underground system in Ilorin and adjoining areas. The aim is to ascertain the groundwater potential of the area. The static water levels were control correlated with the depth to basement contour.
+
+ČESKÝ PŘEKLAD:
+Borehole lithological logs, Schlumberger Vertical Electrical Soundings (VES) a čerpání testovacích dat byly použity k prozkoumání vodotěsných parametrů podzemního systému v Ilorinu a přilehlých oblastech. Cílem je zjistit potenciál podzemních vod v oblasti. Statické hladiny vody byly v souladu s hloubkou do suterénu obrysu."
+"2027-01-01","climate extremes","Crossref/Journal of Socioeconomic and Contemporary Review","https://doi.org/10.64907/xkmf.v7i1.jscr.5","Students may consider artificial intelligence useful for producing climate visuals without gaining a more accurate understanding of climate change. This study examines the marginal and incremental relationship between perceived AI usefulness and climate awareness orientation in Bangladesh. The supplied Group Q 03 survey contains 385 adult respondents, including 294 current students forming the primary sample.
+
+ČESKÝ PŘEKLAD:
+Studenti mohou považovat umělou inteligenci za užitečnou pro tvorbu klimatických vizuálních údajů, aniž by získali přesnější pochopení změny klimatu. Tato studie zkoumá okrajový a přírůstkový vztah mezi vnímanou užitečnou a klimatickou orientací v Bangladéši. Dodaná studie skupiny Q 03 obsahuje 385 dospělých respondentů, včetně 294 současných studentů tvořících primární vzorek."
+"2027-01-01","flood","Crossref/Journal of Transport Geography","https://doi.org/10.1016/j.jtrangeo.2026.104911",""
+"2027-01-01","flood","Crossref/Journal of Water Resources Planning and Management","https://doi.org/10.1061/jwrmd5.wreng-7199","Abstract Timely and precise flood forecasting at subdaily intervals is crucial for mitigating the adverse impact of flood events, particularly through early warnings that enable effective emergency response. This study investigated the efficiency of the Temporal Fusion Transformer (TFT), a state-of-the-art sequence-to-sequence deep learning architecture, for its efficacy in forecasting flood events with lead times from 1 to 24 h across the Atlantic and Gulf coastal regions of the US, extending from Maine to Louisiana. The TFT framework integ...
+
+ČESKÝ PŘEKLAD:
+Abstraktní včasná a přesná předpověď povodní v poddenních intervalech je zásadní pro zmírnění nepříznivého dopadu povodňových událostí, zejména prostřednictvím včasného varování, která umožňují účinnou nouzovou reakci. Tato studie zkoumala účinnost TFT Transformeru časové fúze (Temporal Fusion Transformer, TFT), nejmodernější sekvence-k-sekvence hlubokého učení architektury, pro její účinnost při předpovídání povodňových událostí s olovnatými časy od 1 do 24 hodin napříč atlantskými a pobřežními oblastmi Perského zálivu USA, které se rozšiřují z Maine do Louisiany. Rámec TFT integ..."
+"2027-01-01","flood","Crossref/Land Use Policy","https://doi.org/10.1016/j.landusepol.2026.108333",""
+"2027-01-01","flood","Crossref/Land Use Policy","https://doi.org/10.1016/j.landusepol.2026.108377",""
+"2027-01-01","flood","Crossref/Marine Geology","https://doi.org/10.1016/j.margeo.2026.107921",""
+"2027-01-01","global warming","Crossref/Marine Pollution Bulletin","https://doi.org/10.1016/j.marpolbul.2026.120481",""
+"2027-01-01","global warming","Crossref/Marine Pollution Bulletin","https://doi.org/10.1016/j.marpolbul.2026.120616",""
+"2027-01-01","climate extremes","Crossref/Marine Structures","https://doi.org/10.1016/j.marstruc.2026.104196",""
+"2027-01-01","drought","Crossref/Medical Hypotheses","https://doi.org/10.1016/j.mehy.2026.112256",""
+"2027-01-01","climate extremes","Crossref/Neuropsychologia","https://doi.org/10.1016/j.neuropsychologia.2026.109622",""
+"2027-01-01","global warming","Crossref/Nuclear Instruments and Methods in Physics Research Section A: Accelerators, Spectrometers, Detectors and Associated Equipment","https://doi.org/10.1016/j.nima.2026.171965",""
+"2027-01-01","flood","Crossref/Open Journal of Modern Hydrology","https://doi.org/10.4236/ojmh.2027.171004",""
+"2027-01-01","global warming","Crossref/Organic Geochemistry","https://doi.org/10.1016/j.orggeochem.2026.105319",""
+"2027-01-01","climate extremes","Crossref/Pedagogical Research and Development","https://doi.org/10.64907/xkmf.v6i1.prd.7","Trust in AI supported climate visuals is educationally useful only when its meaning is distinguished from uncritical acceptance. This study examines the relationship between endorsement of accountable reliance conditions and perceived climate awareness in Bangladesh. The supplied Group Q 03 survey contains 385 adult records, including 294 current students forming the primary sample.
+
+ČESKÝ PŘEKLAD:
+Důvěra v klimatickou vizualitu podporovaného AI je vzdělávací užitečná pouze tehdy, pokud se její význam liší od nekritického přijetí. Tato studie zkoumá vztah mezi potvrzením podmínek zodpovědné závislosti a vnímáním povědomí o klimatu v Bangladéši. Dodaný průzkum skupiny Q 03 obsahuje 385 záznamů dospělých, včetně 294 současných studentů tvořících primární vzorek."
+"2027-01-01","climate extremes","Crossref/Physics and Chemistry of the Earth, Parts A/B/C","https://doi.org/10.1016/j.pce.2026.104835",""
+"2027-01-01","climate extremes","Crossref/Physics and Chemistry of the Earth, Parts A/B/C","https://doi.org/10.1016/j.pce.2026.104883",""
+"2027-01-01","climate extremes","Crossref/Physics and Chemistry of the Earth, Parts A/B/C","https://doi.org/10.1016/j.pce.2026.105000",""
+"2027-01-01","drought","Crossref/Physics and Chemistry of the Earth, Parts A/B/C","https://doi.org/10.1016/j.pce.2026.104846",""
+"2027-01-01","drought","Crossref/Physics and Chemistry of the Earth, Parts A/B/C","https://doi.org/10.1016/j.pce.2026.104926",""
+"2027-01-01","drought","Crossref/Physics and Chemistry of the Earth, Parts A/B/C","https://doi.org/10.1016/j.pce.2026.104932",""
+"2027-01-01","drought","Crossref/Physics and Chemistry of the Earth, Parts A/B/C","https://doi.org/10.1016/j.pce.2026.104934",""
+"2027-01-01","drought","Crossref/Physics and Chemistry of the Earth, Parts A/B/C","https://doi.org/10.1016/j.pce.2026.104964",""
+"2027-01-01","drought","Crossref/Physics and Chemistry of the Earth, Parts A/B/C","https://doi.org/10.1016/j.pce.2026.105032",""
+"2027-01-01","drought","Crossref/Plant Physiology and Biochemistry","https://doi.org/10.1016/j.plaphy.2026.112009",""
+"2027-01-01","drought","Crossref/Plant Physiology and Biochemistry","https://doi.org/10.1016/j.plaphy.2026.112060",""
+"2027-01-01","drought","Crossref/Plant Physiology and Biochemistry","https://doi.org/10.1016/j.plaphy.2026.112061",""
+"2027-01-01","drought","Crossref/Plant Science","https://doi.org/10.1016/j.plantsci.2026.113532",""
+"2027-01-01","drought","Crossref/Plant Science","https://doi.org/10.1016/j.plantsci.2026.113551",""
+"2027-01-01","drought","Crossref/Plant Science","https://doi.org/10.1016/j.plantsci.2026.113552",""
+"2027-01-01","drought","Crossref/Plant Science","https://doi.org/10.1016/j.plantsci.2026.113561",""
+"2027-01-01","drought","Crossref/Plant Stress","https://doi.org/10.1016/j.stress.2026.101634",""
+"2027-01-01","drought","Crossref/Plant Stress","https://doi.org/10.1016/j.stress.2026.101638",""
+"2027-01-01","climate extremes","Crossref/Political Geography","https://doi.org/10.1016/j.polgeo.2026.103608",""
+"2027-01-01","climate extremes","Crossref/Progress in Disaster Science","https://doi.org/10.1016/j.pdisas.2026.100829",""
+"2027-01-01","flood","Crossref/Progress in Disaster Science","https://doi.org/10.1016/j.pdisas.2026.100832",""
+"2027-01-01","flood","Crossref/Progress in Disaster Science","https://doi.org/10.1016/j.pdisas.2026.100835",""
+"2027-01-01","global warming","Crossref/Progress in Oceanography","https://doi.org/10.1016/j.pocean.2026.103851",""
+"2027-01-01","heatwave","Crossref/Progress in Oceanography","https://doi.org/10.1016/j.pocean.2026.103889",""
+"2027-01-01","global warming","Crossref/Radiation Physics and Chemistry","https://doi.org/10.1016/j.radphyschem.2026.114278",""
+"2027-01-01","drought","Crossref/Rangeland Ecology & Management","https://doi.org/10.1016/j.rama.2026.101243",""
+"2027-01-01","drought","Crossref/Rangeland Ecology & Management","https://doi.org/10.1016/j.rama.2026.11.002",""
+"2027-01-01","flood","Crossref/Reliability Engineering & System Safety","https://doi.org/10.1016/j.ress.2026.113271",""
+"2027-01-01","global warming","Crossref/Reproductive BioMedicine Online","https://doi.org/10.1016/j.rbmo.2026.106036",""
+"2027-01-01","flood","Crossref/Research in Transportation Business & Management","https://doi.org/10.1016/j.rtbm.2026.101892",""
+"2027-01-01","global warming","Crossref/Resuscitation","https://doi.org/10.1016/j.resuscitation.2026.111435",""
+"2027-01-01","flood","Crossref/Safety Science","https://doi.org/10.1016/j.ssci.2026.107447",""
+"2027-01-01","drought","Crossref/Science of The Total Environment","https://doi.org/10.1016/j.scitotenv.2026.182473",""
+"2027-01-01","global warming","Crossref/Science of The Total Environment","https://doi.org/10.1016/j.scitotenv.2026.182451",""
+"2027-01-01","drought","Crossref/Scientia Horticulturae","https://doi.org/10.1016/j.scienta.2026.115379",""
+"2027-01-01","drought","Crossref/Scientia Horticulturae","https://doi.org/10.1016/j.scienta.2026.115398",""
+"2027-01-01","drought","Crossref/Scientia Horticulturae","https://doi.org/10.1016/j.scienta.2026.115426",""
+"2027-01-01","global warming","Crossref/Scientia Horticulturae","https://doi.org/10.1016/j.scienta.2026.115414",""
+"2027-01-01","global warming","Crossref/Sleep Medicine","https://doi.org/10.1016/j.sleep.2026.109364",""
+"2027-01-01","climate extremes","Crossref/Structural Safety","https://doi.org/10.1016/j.strusafe.2026.102752",""
+"2027-01-01","flood","Crossref/Sustainable Cities and Society","https://doi.org/10.1016/j.scs.2026.108260",""
+"2027-01-01","global warming","Crossref/Sustainable Cities and Society","https://doi.org/10.1016/j.scs.2026.108205",""
+"2027-01-01","global warming","Crossref/Sustainable Cities and Society","https://doi.org/10.1016/j.scs.2026.108252",""
+"2027-01-01","heatwave","Crossref/The European Journal of Psychiatry","https://doi.org/10.1016/j.ejpsy.2026.100393",""
+"2027-01-01","climate extremes","Crossref/The Innovation Geoscience","https://doi.org/10.59717/j.xinn-geo.2026.100261",""
+"2027-01-01","climate extremes","Crossref/The Innovation Geoscience","https://doi.org/10.59717/j.xinn-geo.2026.100271",""
+"2027-01-01","global warming","Crossref/The Innovation Geoscience","https://doi.org/10.59717/j.xinn-geo.2026.100269",""
+"2027-01-01","heatwave","Crossref/The Innovation Geoscience","https://doi.org/10.59717/j.xinn-geo.2026.100260","Under global climate warming, heatwaves have evolved from isolated meteorological events into compound disturbances within social-ecological systems. Current responses, which mainly rely on reactive approaches, cannot effectively address the compound nature of heatwave risks. To address this gap, this study introduces a Prediction-Adaptation-Integration (PAI) framework based on a recursive feedback loop, which reframes heatwave governance as a dynamic system.
+
+ČESKÝ PŘEKLAD:
+Při globálním oteplování klimatu se tepelné vlny vyvinuly z izolovaných meteorologických událostí do složených poruch v rámci sociálně-ekologických systémů. Současné reakce, které se spoléhají především na reaktivní přístupy, nemohou účinně řešit složitou povahu rizik vederních vln. K řešení této mezery tato studie zavádí rámec Predikce-Adaptace-Integrace (PAI) založený na rekurzivní zpětné vazbě, která přerámuje správu tepelných vln jako dynamický systém."
+"2027-01-01","drought","Crossref/The Plant Journal","https://doi.org/10.1111/tpj.71337",""
+"2027-01-01","climate extremes","Crossref/Tourism Heritage and Cultural Studies","https://doi.org/10.64907/xkmf.v7i1.thcs.1","AI literacy may support critical evaluation of climate visuals without necessarily translating into an intention to strengthen climate awareness. This study examines that distinction using the Group Q 03 survey from Bangladesh. The database contains 385 adult respondents, of whom 294 report current student status and form the primary sample.
+
+ČESKÝ PŘEKLAD:
+AI gramotnost může podpořit kritické hodnocení klimatických vizuálních údajů, aniž by se nutně překládalo do záměru posílit povědomí o klimatu. Tato studie zkoumá, že rozlišení pomocí průzkumu skupiny Q 03 z Bangladéše. Databáze obsahuje 385 dospělých respondentů, z nichž 294 hlásí současný stav studentů a tvoří primární vzorek."
+"2027-01-01","flood","Crossref/Transportation Geotechnics","https://doi.org/10.1016/j.trgeo.2026.102557",""
+"2027-01-01","flood","Crossref/Transportation Research Part D: Transport and Environment","https://doi.org/10.1016/j.trd.2026.105685",""
+"2027-01-01","heatwave","Crossref/Transportation Research Part D: Transport and Environment","https://doi.org/10.1016/j.trd.2026.105677",""
+"2027-01-01","drought","Crossref/Trees, Forests and People","https://doi.org/10.1016/j.tfp.2026.101575",""
+"2027-01-01","flood","Crossref/Tunnelling and Underground Space Technology","https://doi.org/10.1016/j.tust.2026.108092",""
+"2027-01-01","drought","Crossref/Water Research","https://doi.org/10.1016/j.watres.2026.127052",""
+"2027-01-01","flood","Crossref/Water Research","https://doi.org/10.1016/j.watres.2026.126749",""
+"2027-01-01","flood","Crossref/Water Research","https://doi.org/10.1016/j.watres.2026.126760",""
+"2027-01-01","flood","Crossref/Water Research","https://doi.org/10.1016/j.watres.2026.126783",""
+"2027-01-01","flood","Crossref/Water Research","https://doi.org/10.1016/j.watres.2026.126929",""
+"2027-01-01","flood","Crossref/Water Research","https://doi.org/10.1016/j.watres.2026.126983",""
+"2027-01-01","flood","Crossref/Water Research","https://doi.org/10.1016/j.watres.2026.127064",""
+"2027-01-01","flood","Crossref/Water Research","https://doi.org/10.1016/j.watres.2026.127072",""
+"2027-01-01","flood","Crossref/Water Research","https://doi.org/10.1016/j.watres.2026.127343",""
+"2027-01-01","flood","Crossref/Water Research","https://doi.org/10.1016/j.watres.2026.127347",""
+"2027-01-01","flood","Crossref/Water Research","https://doi.org/10.1016/j.watres.2026.127445",""
+"2027-01-01","global warming","Crossref/Water Research","https://doi.org/10.1016/j.watres.2026.127057",""
+"2027-01-01","flood","Crossref/Watershed Ecology and the Environment","https://doi.org/10.1016/j.wsee.2026.08.003",""
+"2027-01-01","climate extremes","Crossref/Weather, Climate, and Society","https://doi.org/10.1175/wcas-d-26-0093.1","AbstractFuture climate information is essential for adaptation decision-making. Yet, future climate information can be challenging to communicate, in part due to climate science uncertainties. Nonclimate scientists can find it difficult to accurately interpret future climate information.
+
+ČESKÝ PŘEKLAD:
+AbstraktBudoucí informace o klimatu jsou nezbytné pro adaptaci rozhodování.Ale budoucí informace o klimatu mohou být náročné komunikovat, částečně kvůli nejistotě v oblasti vědy o klimatu. Neklimatičtí vědci mohou najít obtížné přesně interpretovat budoucí informace o klimatu."
+"2027-01-01","climate extremes","Crossref/World Development","https://doi.org/10.1016/j.worlddev.2026.107546",""
+"2027-01-01","global warming","Crossref/iScience","https://doi.org/10.1016/j.isci.2026.118520",""
 "2026-12-31","flood","Crossref/ALAM CIPTA International Journal Of Sustainable Tropical Design & Practice","https://doi.org/10.47836/ac.19.s2.paper07","The Netherlands is internationally recognised for its long-standing experience in flood risk management and climate adaptation. Its low-lying geography, extensive river network and coastal exposure have driven the development of diverse flood resilience approaches, ranging from engineered defences to nature-based and spatial planning measures. However, sea-level rise, changing river discharges, intensified precipitation and competing demands for land and water increasingly challenge conventional approaches.
 
 ČESKÝ PŘEKLAD:
@@ -59,11 +467,23 @@ Tato studie zkoumala vztah mezi technologickou integrací a třemi funkcemi vzd�
 
 ČESKÝ PŘEKLAD:
 Elektronický zdravotní záznam (EHR) systémy zlepšují dostupnost klinických informací, ale i nadále čelí výzvám spojeným s fragmentovanými záznamy, centralizovanými registry totožnosti, neoprávněným přístupem a expozicí citlivým informacím o pacientech. Tento článek představuje rámec pro EHR kontrolovaný pacienty, který kombinuje decentralizovanou identitu (DID), ověřitelné doklady, důkazy o nulových poznatcích (ZKP), povolený blokový řetěz, správu smart-contractu, a šifrované úložiště mimo řetěz. Navržený design umisťuje pacienty do..."
+"2026-12-31","climate extremes","Crossref/Georgian Educational Mine","https://doi.org/10.84279/gem.v6.i1.01","Floods, landslides and droughts destroy business assets, yet financial statements report land, buildings, furniture, plant and stock at cost, with no sign of the climate hazard they carry and no resources set aside against it. This conceptual paper proposes an accounting framework that makes climate disaster risk visible in the financial statements of a business entity, demonstrated on tourism real estate. Every asset, fixed, current and financial, is placed in one of five Climate Vulnerability Classes according to its severe-event damage ra...
+
+ČESKÝ PŘEKLAD:
+Povodně, sesuvy půdy a sucha ničí obchodní majetek, přesto finanční výkazy uvádějí pozemky, budovy, nábytek, závod a zásoby za cenu, bez známek klimatického nebezpečí, které nesou, a žádné zdroje vyčleněné proti němu.Tento koncepční dokument navrhuje účetní rámec, který činí klimatické katastrofy riziko viditelné ve finančních výkazech podnikatelského subjektu, demonstrované na nemovitostech cestovního ruchu. Každé aktivum, pevné, současné a finanční, je umístěn v jedné z pěti Klimatické vulnerability třídy podle jeho těžké-event škody ra..."
+"2026-12-31","climate extremes","Crossref/Georgian Educational Mine","https://doi.org/10.84279/gem.v6.i1.15","Floods, landslides and droughts destroy business assets, yet financial statements report land, buildings, furniture, plant and stock at cost, with no sign of the climate hazard they carry and no resources set aside against it. This conceptual paper proposes an accounting framework that makes climate disaster risk visible in the financial statements of a business entity, demonstrated on tourism real estate. Every asset, fixed, current and financial, is placed in one of five Climate Vulnerability Classes according to its severe-event damage ra...
+
+ČESKÝ PŘEKLAD:
+Povodně, sesuvy půdy a sucha ničí obchodní majetek, přesto finanční výkazy uvádějí pozemky, budovy, nábytek, závod a zásoby za cenu, bez známek klimatického nebezpečí, které nesou, a žádné zdroje vyčleněné proti němu.Tento koncepční dokument navrhuje účetní rámec, který činí klimatické katastrofy riziko viditelné ve finančních výkazech podnikatelského subjektu, demonstrované na nemovitostech cestovního ruchu. Každé aktivum, pevné, současné a finanční, je umístěn v jedné z pěti Klimatické vulnerability třídy podle jeho těžké-event škody ra..."
 "2026-12-31","global warming","Crossref/Global Business & Economics Anthology","https://doi.org/10.47341/gbea.26127","Water scarcity is intensified not only by climate change and population growth, but also by failures to capture rainwater, reuse wastewater and maintain efficient distribution systems. This paper examines the human, economic and environmental consequences of those failures; compares rainwater harvesting, water recycling and desalination approaches; and argues that integrated water management should treat rainfall and wastewater as recoverable assets within a circular economy. Renewable freshwater availability per person varies substantially ...
 
 ČESKÝ PŘEKLAD:
 Nedostatek vody je zintenzivněn nejen změnou klimatu a růstem populace, ale i neschopností zachytit dešťovou vodu, opětovného použití odpadních vod a udržovat účinné distribuční systémy. Tento článek zkoumá lidské, ekonomické a environmentální důsledky těchto selhání; porovnává způsoby sběru dešťové vody, recyklace vody a odsolování; a tvrdí, že integrované hospodaření s vodou by mělo zacházet s dešťovými vodami a odpadními vodami jako s využitelnými prostředky v rámci kruhové ekonomiky. Obnovitelná dostupnost sladkých vod na osobu se podstatně liší ..."
 "2026-12-31","global warming","Crossref/Global Change, Peace & Security","https://doi.org/10.1080/14781158.2026.2784239",""
+"2026-12-31","global warming","Crossref/Global Clinical Engineering Journal","https://doi.org/10.31354/globalce.v8i4.612","Editor's Corner by Saide Calil.
+
+ČESKÝ PŘEKLAD:
+Šéfredaktorův roh od Saida Calila."
 "2026-12-31","global warming","Crossref/Global Journal of Engineering and Technology Advances","https://doi.org/10.30574/gjeta.2026.29.3.0369","Structural digital twins of legacy aircraft depend on geometric baselines rebuilt from three-dimensional (3D) scans of physical parts. However, these scans regularly miss parts like fasteners and rivets, hidden mating surfaces and sections of partly captured features. This technical note presents a seven-stage, feature-level decision framework for handling these gaps.
 
 ČESKÝ PŘEKLAD:
@@ -146,6 +566,10 @@ Jižní Sindh, Pákistán, je jedním z nejvíce klimaticky citlivých oblastí 
 
 ČESKÝ PŘEKLAD:
 Tento výzkum zkoumal koncept digitální transformace jako způsob, jak vybudovat odolnost vůči klimatu a inteligentní správu společenství. Tato studie se zejména snažila prozkoumat způsoby, jakými mohou digitální technologie, rozhodování založené na datech, inteligentní infrastruktury a participativní řízení pomoci komunitám připravit se na klimatická rizika, reagovat na ně a zotavit se z nich. V tomto ohledu byl použit kvalitativní a koncepční výzkumný přístup k identifikaci příslušných konceptů odolnosti klimatu, inteligentní komunity, digitálního ..."
+"2026-12-31","climate extremes","Crossref/International Journal of Current Research in Science and Technology","https://doi.org/10.67591/crst.v12i2.141","Telangana, carved out of Andhra Pradesh in June 2014, is a semi-arid, hard-rock state on the Deccan Plateau. Four monsoon months bring 80 per cent of its 919 mm of annual rainfall, and district normals run from 579 mm to 1,339 mm. Since 2014 it has mounted one of India's most capital-intensive water programmes, yet no study has set the spatial spread of these policies against district-level hydro-climatic vulnerability in a single GIS-policy framework.
+
+ČESKÝ PŘEKLAD:
+Telangana, vytesaná z Andhry Pradeshe v červnu 2014, je poloostrý, hard-rockový stát na Deccan Plateau. Čtyři monzunové měsíce přinášejí 80% z jeho 919 mm ročních srážek, a okresní normály běží od 579 mm do 1,339 mm. Od roku 2014 nainstaloval jeden z indických nejvíce kapitálově náročných vodních programů, ale žádná studie nestanovila prostorové rozšíření těchto politik proti hydroklimatické zranitelnosti na úrovni okresu v jediném GIS-politickém rámci."
 "2026-12-31","flood","Crossref/International Journal of Disaster Resilience in the Built Environment","https://doi.org/10.1108/ijdrbe-05-2026-0089","PurposeThis study aims to review and synthesise the attributes used in post-flood building damage assessment and develops a measurability-based prioritisation framework for building-level characterisation. It addresses inconsistencies in how building information is recorded, measured and used to support inspection, repair, adaptation and resilient reconstruction. Design/methodology/approachA structured, attribute-focused review was undertaken across four interacting domains: building characteristics, flow and hydraulics, environmental condit...
 
 ČESKÝ PŘEKLAD:
@@ -154,6 +578,10 @@ Tento výzkum zkoumal koncept digitální transformace jako způsob, jak vybudov
 
 ČESKÝ PŘEKLAD:
 ÚčelTento dokument zkoumá, zda vlastnictví bankovních účtů zlepšuje finanční odolnost domácností napříč rozvíjejícími se trhy a ekonomikami s nízkými příjmy. Vyvíjíme dvouletý model optimalizace domácností, který poskytuje mikrozáklady pro vztah mezi vlastnictvím účtu a připraveností na mimořádné situace."
+"2026-12-31","climate extremes","Crossref/International Journal of Emerging Multidisciplinaries: Social Science","https://doi.org/10.54938/ijemd-ss.2027.06.1.995","Sindh's exposure to heat, flood and water-stress risks is already eroding provincial fiscal space, yet the Sindh Climate Change Policy 2022 lacks a budget framework for implementation. This article argues that, in a devolved and fiscally constrained province, climate resilience is first a public financial management (PFM) design problem. Building on the literatures on climate budget tagging, ecological fiscal transfers and fiscal federalism, and on a review of Pakistan's federal and provincial fiscal arrangements, it proposes an Integrated C...
+
+ČESKÝ PŘEKLAD:
+Sindh je vystavena riziku horka, povodeň a vodní napětí již eroduje provinční fiskální prostor, ale Sindh Climate Change Policy 2022 postrádá rozpočtový rámec pro provádění. Tento článek tvrdí, že v devolvované a fiskálně omezené provincii je odolnost klimatu nejprve problémem veřejného finančního řízení (PFM). Budování na literaturách týkajících se označování rozpočtu na klima, ekologických fiskálních transferů a fiskální federalismus, a na základě přezkumu pákistánských federálních a provinčních fiskálních opatření navrhuje integrovanou fiskální..."
 "2026-12-31","flood","Crossref/International Journal of Intelligent Engineering and Systems","https://doi.org/10.22266/ijies2026.1231.22","Urban flood evacuation requires decision support that links inundation, road accessibility, and shelter locations. This study develops a City Digital Twin prototype for Bandung, Indonesia, that couples Soil Conservation Service Curve Number runoff, a two-dimensional diffusion-wave inundation model, and a multi-shelter Dijkstra router that penalizes flooded roads and removes those deeper than 0.50 m. In a controlled evaluation with synthetic inundation, 40 origins, and six shelters, the router was compared with distance-based Dijkstra and a r...
 
 ČESKÝ PŘEKLAD:
@@ -166,6 +594,10 @@ Rychlé a přesné včasné varování proti záplavám je nezbytné pro sníže
 
 ČESKÝ PŘEKLAD:
 V Malajsii, záplavy a sesuv půdy se prodávají jako paušální doplněk k požární politice, bez ohledu na umístění nebo výstavbu. Ceny obou nebezpečí společně z hazard mapy obdržela jen málo místní pozornost. Tato studie formuluje a analyzuje lokalizační multi-hazardní cenový rámec, který převádí geografický informační systém (GIS) hazard mapy na transparentní, risk-diferenční prémie a takafální příspěvky."
+"2026-12-31","flood","Crossref/JOURNAL FOR SECURITY MANAGEMENT WITH ENGINEERING APPLICATION","https://doi.org/10.70995/jsme.v2.i1.02","The catastrophic floods of May 2014 exposed critical weaknesses in local DDR capacities in Bosnia and Herzegovina’s decentralized governance system. This study examined the municipal implementation of the USAID-funded PREPS I and II projects in the City of Doboj. The objective was to analyse how an international DRR intervention was operationalised at the local level, focusing on institutional coordination, community engagement, and long-term sustainability.
+
+ČESKÝ PŘEKLAD:
+Katastrofální záplavy v květnu 2014 odhalily kritické nedostatky v místních kapacitách DDR v Bosně a Hercegovině, decentralizovaný systém správy věcí veřejných. Tato studie zkoumala provádění projektů PREPS I a II financovaných USAID ve městě Doboj. Cílem bylo analyzovat, jak byla na místní úrovni zprovozněna mezinárodní intervence DRR, která se zaměřuje na institucionální koordinaci, zapojení do komunity a dlouhodobou udržitelnost."
 "2026-12-31","global warming","Crossref/Journal of Global Health","https://doi.org/10.7189/jogh.16.04399",""
 "2026-12-31","global warming","Crossref/Journal of Global Health and Social Medicine","https://doi.org/10.61440/jghsm.2026.v2.66","In the scientific community, cerebral palsy (CP) is defined as a group of permanent neurological disorders affecting movement, posture, and coordination, typically resulting from disturbances in the development of the fetal or infant brain or non-progressive brain injury occurring before, during, or shortly after birth. Conventional medical management focuses primarily on symptom management and functional improvement through interventions such as physical, occupational, and speech therapy. Although rehabilitation can promote functional gains...
 
@@ -223,6 +655,10 @@ Pemetaan genangan banjir memerlukan indeks spektral untuk membedakan permukaan t
 "2026-12-31","drought","Crossref/Korean Journal of Remote Sensing","https://doi.org/10.7780/kjrs.2026.42.6.15",""
 "2026-12-31","global warming","Crossref/L'IDEA","https://doi.org/10.69114/lidea/2026.1612-1667",""
 "2026-12-31","global warming","Crossref/L'IDEA","https://doi.org/10.69114/lidea/2026.1614-1653",""
+"2026-12-31","flood","Crossref/Libyan Journal of Science &Technology","https://doi.org/10.37376/ljst.v16i2.8131","Climate change has increased and is anticipated to further increase the intensity and frequency of many extreme weather events. This study focused on regions with high exposure to climate change-induced extreme rainfall events in the Green Mountain region in northeast Libya. The 2023 storm and Derna flood represent a climate and environmental disaster for Libya.
+
+ČESKÝ PŘEKLAD:
+Klimatické změny se zvýšily a očekává se, že se dále zvýší intenzita a četnost mnoha extrémních povětrnostních událostí. Tato studie se zaměřila na regiony s vysokou expozicí extrémním srážkám vyvolaným změnou klimatu v regionu Zelené hory v severovýchodní Libyi. Bouře 2023 a potopa Derna představují pro Libyi klimatickou a ekologickou katastrofu."
 "2026-12-31","drought","Crossref/Manglar","https://doi.org/10.57188/manglar.2026.052","El déficit hídrico limita la productividad del sorgo, especialmente cuando coincide con temperaturas elevadas. Aunque las revisiones previas describen respuestas morfofisiológicas y moleculares, persiste una brecha entre la identificación de mecanismos, su validación funcional y su contribución al rendimiento. Esta revisión contrasta evidencia de adquisición y conservación del agua, regulación estomática, ajuste osmótico, defensa antioxidante y regulación molecular, diferenciando asociaciones, intervenciones funcionales y resultados agronómi...
 
 ČESKÝ PŘEKLAD:
@@ -232,6 +668,8 @@ El déficit hídrico limita la productividad del sorgo, especialmente cuando con
 
 ČESKÝ PŘEKLAD:
 Východiska: Současné záplavy ohrožují přístup k základním zdravotnickým službám v Padang City, Indonésie. Cíl: Tato studie mapovala dokumentovanou expozici povodní a připravenost na zdraví, syntetizovala důkazy v šesti oblastech odolnosti a navrhla monitorovací ukazatele. Metody: Purposivní dokumentární analýza pěti záznamů specifických pro Padang (dvě empirické studie, jedno rozhodnutí starosty, jedna zpráva o zdravotní krizi a jedno doporučení BPBD) byla doplněna o kontextovou literaturu."
+"2026-12-31","climate extremes","Crossref/PLOS Climate","https://doi.org/10.1371/journal.pclm.0001136",""
+"2026-12-31","climate extremes","Crossref/PLOS Climate","https://doi.org/10.1371/journal.pclm.0001137",""
 "2026-12-31","global warming","Crossref/PLOS Global Public Health","https://doi.org/10.1371/journal.pgph.0006401","Global evidence demonstrates that midwives are central to improving quality, respectful, and rights-based maternal-newborn care, yet few practical tools exist to support countries in comprehensively assessing their midwifery profession and workforce, informing investment decision-making, and supporting a transition toward midwifery models of care. The Midwifery Accelerator, published in 2025 by the United Nations Population’s Fund, the World Health Organization, the United Nations Children’s Fund, the International Confederation of Midwives ...
 
 ČESKÝ PŘEKLAD:
@@ -244,6 +682,10 @@ Globální zdravotní a vývojové metriky umožňují srovnání mezi jednotliv
 
 ČESKÝ PŘEKLAD:
 Násilí na pracovišti proti zdravotnickým pracovníkům je uznávanou globální pracovní krizí s doloženými důsledky pro udržení pracovních sil, bezpečnost pacientů a institucionální funkci. I přes rostoucí legislativní aktivitu, mezery v prosazování a strukturální nedostatky v právním využití přetrvávají v jednotlivých jurisdikcích, přičemž země s nízkými a středními příjmy zůstávají výrazně pod ochranou. Tato studie představuje globální přehled legislativních a institucionálních reakcí na násilí na pracovišti proti zdravotnickým pracovníkům, které používají Bangladéš jako..."
+"2026-12-31","climate extremes","Crossref/Panrita Journal of Civic Education","https://doi.org/10.64850/panrita.v1i2.837","Escalating global climate risks expose entrenched social inequities that test young people’s democratic agency, yet formal civic education and school-based climate literacy programs frequently remain insulated from structural questions of climate justice. This systematic literature review evaluates scholarship connecting civic education with youth public participation in climate justice, diagnoses thematic tensions alongside methodological blind spots, and constructs an integrative pedagogical framework suited to Indonesia. Following the PRI...
+
+ČESKÝ PŘEKLAD:
+Vylepšování globálních klimatických rizik odhaluje zakořeněné sociální nepravosti, které testují mladé lidi, demokratické agentury, ale formální občanské vzdělávání a programy klimatické gramotnosti založené na školách jsou často izolovány od strukturálních otázek klimatické spravedlnosti. Tato systematická literatura hodnotí stipendium spojující občanské vzdělávání s účastí mladých lidí na klimatické spravedlnosti, diagnostikuje tematické napětí spolu s metodickými slepými místy a vytváří integrační pedagogický rámec vhodný pro Indonésii."
 "2026-12-31","climate extremes","Crossref/Social Communication","https://doi.org/10.57656/sc-2026-0013","Climate change poses a representational and affective problem: it is planetary in scale, uneven in its consequences, and often difficult to apprehend through everyday experience. This article argues that climate dystopias do not merely imagine bad futures; they reveal that the future itself is socially distributed, in the sense that access to future-oriented capacities and possibilities is unequally secured. I use the term futurity privilege to name the socially produced capacity to encounter ecological catastrophe primarily as anticipation ...
 
 ČESKÝ PŘEKLAD:
